@@ -188,3 +188,10 @@ How lessons get here: see [README.md](README.md).
   first in `pluginManagement` and `dependencyResolutionManagement`, and sets the test task's
   `robolectric.dependency.repo.url` to it: Robolectric fetches its Android jar at test time by itself. *(SunLighn,
   2026-11-22: the build passed and every screen test failed with "Failed to fetch maven artifact".)*
+- **A function that copies a record copies every field, and a test reads each one back.** Fields added later are the
+  ones a hand-written copy forgets. *(SunLighn, 2026-11-28: `addShot` never copied the mode a shot was made in, so
+  "a saved shot reopens where it was made" had never worked; found only when a new feature saved shots too.)*
+- **Let the model choose and let the app's own tested code answer the facts.** When an LLM plans something the app can
+  compute (times, places, sizes), ask the model only for what it knows (names, taste, what the words mean), run every
+  fact through the app's code, and drop, with its reason, whatever does not hold. *(SunLighn 4.1, 2026-11-28: the AI
+  planner asks Claude for landmarks and how to shoot them; every sun and moon time comes from Find the spot's sums.)*
