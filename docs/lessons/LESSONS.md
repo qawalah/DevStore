@@ -175,6 +175,10 @@ How lessons get here: see [README.md](README.md).
   said itself. *(SunLighn, 2026-11-15: 2.0.0 looked finished and the tester gave up at the viewfinder: five
   unlabelled icons and a word, "the line", that was never introduced.)*
 
+- **A test proves the very view the owner named, not a neighbour that shows the same idea.** When two screens share a
+  feature, assert on the one asked for. *(SunLighn, 2026-11-29: "both sun and moon on Now's timeline" went onto another
+  screen's chart; the test read Now's text, which did show both, and passed.)*
+
 ## Working with Claude on an app
 
 - **Compile and run all tests before pushing to `main`.** The push is the release.
