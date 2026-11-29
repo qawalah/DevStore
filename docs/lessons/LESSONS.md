@@ -138,6 +138,11 @@ How lessons get here: see [README.md](README.md).
   screen's answer, list the checks the older one makes and share them in one function. *(SunLighn, 2026-11-29: the AI
   planner reused Find the spot's sums but not its water check, and suggested standing in the sea.)*
 
+- **A key that shares "this" shares exactly this.** Name what a share or send key acts on, and pass only that. *(SunLighn,
+  2026-11-29: "Send the trip" and the trip's picture sent every saved shot.)*
+- **A picture shared out must mean something to someone who has never seen the app.** Show real things and say in words
+  what it is; no private symbols. *(SunLighn, 2026-11-29: a trip card drew each shot as a block, a line and a dot.)*
+
 ## Links between devices (phone, TV, PC)
 
 - **Stop reaches the other side.** When the user stops on one device, the other stops playing or working.
