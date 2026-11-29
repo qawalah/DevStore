@@ -188,6 +188,12 @@ How lessons get here: see [README.md](README.md).
   first in `pluginManagement` and `dependencyResolutionManagement`, and sets the test task's
   `robolectric.dependency.repo.url` to it: Robolectric fetches its Android jar at test time by itself. *(SunLighn,
   2026-11-22: the build passed and every screen test failed with "Failed to fetch maven artifact".)*
+- **On Android 11 and later, declare the system services you look for in the manifest's `<queries>`.** Text-to-speech
+  (`android.intent.action.TTS_SERVICE`) finds no engine without it and fails quietly; declare the speech intent too.
+  *(SunLighn 4.5, 2026-11-29: caught while adding Read aloud, before release.)*
+- **In a screen test, wait for a key's own full label, not words it shares with a sentence.** A "contains" search for
+  "Save the trip" matched the note "nothing is saved until Save the trip" while work was still running, so the test failed
+  only on a slow machine. *(SunLighn, 2026-11-28)*
 - **A function that copies a record copies every field, and a test reads each one back.** Fields added later are the
   ones a hand-written copy forgets. *(SunLighn, 2026-11-28: `addShot` never copied the mode a shot was made in, so
   "a saved shot reopens where it was made" had never worked; found only when a new feature saved shots too.)*
