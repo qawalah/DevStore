@@ -134,6 +134,10 @@ How lessons get here: see [README.md](README.md).
   2026-11-29: Settings became a page over Home over the live map; every animation drew three full screens a frame and the
   owner found the whole app laggy.)*
 
+- **Every place that suggests something runs every check the others run on it.** When a new screen reuses an older
+  screen's answer, list the checks the older one makes and share them in one function. *(SunLighn, 2026-11-29: the AI
+  planner reused Find the spot's sums but not its water check, and suggested standing in the sea.)*
+
 ## Links between devices (phone, TV, PC)
 
 - **Stop reaches the other side.** When the user stops on one device, the other stops playing or working.
