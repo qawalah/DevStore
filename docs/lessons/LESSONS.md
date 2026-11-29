@@ -129,6 +129,11 @@ How lessons get here: see [README.md](README.md).
   range only renamed a focal length, and Auto distance read the same as Fixed; the owner: "the lens doesn't change
   anything".)*
 
+- **A full-screen page laid over another screen does not stop Android drawing what is under it: hide what it covers.**
+  Make the views under the top opaque page invisible (keep their layout) and show them again when it goes. *(SunLighn,
+  2026-11-29: Settings became a page over Home over the live map; every animation drew three full screens a frame and the
+  owner found the whole app laggy.)*
+
 ## Links between devices (phone, TV, PC)
 
 - **Stop reaches the other side.** When the user stops on one device, the other stops playing or working.
