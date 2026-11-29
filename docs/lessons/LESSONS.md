@@ -197,6 +197,9 @@ How lessons get here: see [README.md](README.md).
 - **A function that copies a record copies every field, and a test reads each one back.** Fields added later are the
   ones a hand-written copy forgets. *(SunLighn, 2026-11-28: `addShot` never copied the mode a shot was made in, so
   "a saved shot reopens where it was made" had never worked; found only when a new feature saved shots too.)*
+- **A number from a model that the app's sums depend on is shown with its source and can be corrected.** Ask the model
+  whether it is sure, say "estimate" on screen, and let the owner type the real value; the sums follow. *(SunLighn 4.7,
+  2026-11-29: Claude gave 235 m for a 126 m tower and the planned spot was twice too far.)*
 - **Let the model choose and let the app's own tested code answer the facts.** When an LLM plans something the app can
   compute (times, places, sizes), ask the model only for what it knows (names, taste, what the words mean), run every
   fact through the app's code, and drop, with its reason, whatever does not hold. *(SunLighn 4.1, 2026-11-28: the AI
