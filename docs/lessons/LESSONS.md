@@ -197,6 +197,11 @@ How lessons get here: see [README.md](README.md).
 - **A function that copies a record copies every field, and a test reads each one back.** Fields added later are the
   ones a hand-written copy forgets. *(SunLighn, 2026-11-28: `addShot` never copied the mode a shot was made in, so
   "a saved shot reopens where it was made" had never worked; found only when a new feature saved shots too.)*
+- **When the app draws its own day and night, give every text field the app's text colours.** An activity on Android's
+  dark theme writes white in a field left alone: white on white in a light dialog. *(SunLighn 4.8, 2026-11-29: in several
+  places.)*
+- **Inside a dialog, use a system list, and make switches restyle themselves.** A list the app draws in its own screen opens
+  behind the dialog, and nothing rebuilds a dialog to show a switch's new choice. *(SunLighn 4.8, 2026-11-29.)*
 - **A number from a model that the app's sums depend on is shown with its source and can be corrected.** Ask the model
   whether it is sure, say "estimate" on screen, and let the owner type the real value; the sums follow. *(SunLighn 4.7,
   2026-11-29: Claude gave 235 m for a 126 m tower and the planned spot was twice too far.)*
